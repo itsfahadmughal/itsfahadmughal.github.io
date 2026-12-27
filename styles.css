@@ -181,3 +181,8 @@ footer { width: min(calc(100% - 40px),var(--max)); margin: 0 auto; border-top: 1
   .metrics article:last-child { border-bottom: 0; }
   .project-content { padding: 21px; }
 }
+
+.project-group-heading { color: var(--text); margin: 0 0 18px; font-size: 25px; }
+.demo-heading { margin-top: 55px; }
+.demo-heading + .section-note { margin: 0 0 24px; }
+.project-links { display: flex; flex-wrap: wrap; gap: 12px 20px; }
