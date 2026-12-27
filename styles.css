@@ -231,3 +231,8 @@ main section[id] { scroll-margin-top: 110px; }
   .project-card, .project-image img, .button { transition: none; }
   .cursor-glow { display: none; }
 }
+
+/* Real demo screenshots, captured by browser-based CI. */
+.demo-preview { background: #edf2f7; }
+.demo-preview a { display: block; height: 100%; }
+.demo-preview img { object-fit: contain; object-position: center; }
