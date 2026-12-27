@@ -1,6 +1,6 @@
 # Muhammad Fahad Manzoor — Frontend & Full-Stack Engineer Portfolio
 
-Responsive, static GitHub Pages portfolio. Commercial contributions and AI-assisted independent demos are listed separately to distinguish production experience from synthetic learning projects.
+Responsive, static GitHub Pages portfolio. Commercial contributions and AI-assisted independent demos are listed separately to distinguish production experience from synthetic learning projects. Four commercial case studies cover SupplyCanvas, STAV Dresden, QualityFriend and the hotel voucher system through business context, contributions and validation or project scope; no proprietary code, customer data or unverified production metrics are included.
 
 ## Local preview
 

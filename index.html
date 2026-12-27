@@ -25,13 +25,14 @@
       <span>Muhammad Fahad Manzoor</span>
     </a>
 
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
       <span></span><span></span><span></span>
     </button>
 
-    <nav class="nav" aria-label="Main navigation">
+    <nav id="primary-navigation" class="nav" aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
+      <a href="#case-studies">Case studies</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a class="nav-cta" href="#contact">Contact</a>
@@ -52,7 +53,7 @@
         </p>
 
         <div class="hero-actions">
-          <a class="button primary" href="#projects">View selected work</a>
+          <a class="button primary" href="#case-studies">View selected work</a>
           <a class="button secondary" href="Muhammad_Fahad_Manzoor_Resume.pdf" target="_blank" rel="noopener">Download
             résumé</a>
         </div>
@@ -210,9 +211,114 @@
       </div>
     </section>
 
+    <section id="case-studies" class="section" aria-labelledby="case-studies-heading">
+      <div class="section-heading reveal">
+        <span class="kicker">03 · Technical case studies</span>
+        <h2 id="case-studies-heading">From a business problem to a usable product.</h2>
+        <p class="section-note">Four commercial contributions, described at a high level. Proprietary source code, customer records and internal metrics are not included.</p>
+      </div>
+      <div class="case-grid">
+        <article class="case-card reveal" id="case-supplycanvas" aria-labelledby="case-supplycanvas-title">
+          <div class="case-header">
+            <span class="case-label">Working Student Software Engineer · Jul 2025–Present</span>
+            <h3 id="case-supplycanvas-title">SupplyCanvas — document review workflows</h3>
+            <div class="tags"><span>Angular</span><span>TypeScript</span><span>Angular Material</span><span>REST / Fastify</span><span>Playwright / Cucumber</span></div>
+          </div>
+          <dl class="case-details">
+            <div>
+              <dt>01 · Problem</dt>
+              <dd>Supply-chain teams need to handle multiple evidence documents and review the right pages and document types without losing the context of other uploaded files.</dd>
+            </div>
+            <div>
+              <dt>02 · Contribution</dt>
+              <dd>I contributed Angular features for batch uploads, PDF previews, page splitting, grouping and editable document-type suggestions. I also worked with reusable components, multilingual UI, REST integration, and AI-assisted translation.</dd>
+            </div>
+            <div>
+              <dt>03 · Validation &amp; learning</dt>
+              <dd>I developed end-to-end coverage with Playwright and Cucumber. In this kind of document workflow, preserving the review state and allowing users to correct automated suggestions are important design considerations.</dd>
+            </div>
+          </dl>
+          <div class="project-links case-links">
+            <a href="https://supplycanvas.com" target="_blank" rel="noopener noreferrer">Public product website ↗</a>
+            <a href="https://app.supplycanvas.com" target="_blank" rel="noopener noreferrer">Application (sign-in required) ↗</a>
+          </div>
+        </article>
+        <article class="case-card reveal" id="case-stav" aria-labelledby="case-stav-title">
+          <div class="case-header">
+            <span class="case-label">Full-Stack Developer · Apr–Dec 2026</span>
+            <h3 id="case-stav-title">STAV Dresden — multilingual employment website</h3>
+            <div class="tags"><span>Next.js</span><span>React</span><span>PostgreSQL</span><span>Payload CMS</span><span>i18n</span></div>
+          </div>
+          <dl class="case-details">
+            <div>
+              <dt>01 · Problem</dt>
+              <dd>A student employment agency needs to present its services to students, employers and households across languages and device sizes, with structured content that can be maintained.</dd>
+            </div>
+            <div>
+              <dt>02 · Contribution</dt>
+              <dd>As part of the project team I worked on the multilingual, responsive Next.js website, PostgreSQL and Payload CMS, as well as content presentation and build/deployment workflows.</dd>
+            </div>
+            <div>
+              <dt>03 · Validation &amp; learning</dt>
+              <dd>I worked with frontend and CMS readiness during local build/deployment checks. The public website illustrates the delivered user experience. It reinforced the value of keeping translated content and presentation consistent across a database-backed application.</dd>
+            </div>
+          </dl>
+          <div class="project-links case-links">
+            <a href="https://stav-dresden.de/en" target="_blank" rel="noopener noreferrer">Live public website ↗</a>
+          </div>
+        </article>
+        <article class="case-card reveal" id="case-qualityfriend" aria-labelledby="case-qualityfriend-title">
+          <div class="case-header">
+            <span class="case-label">Hotel Weihrerhof · Jul 2020–Feb 2024</span>
+            <h3 id="case-qualityfriend-title">QualityFriend — hospitality software &amp; AI chat API</h3>
+            <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Fastify</span><span>PostgreSQL</span><span>LLM APIs</span><span>MCP</span></div>
+          </div>
+          <dl class="case-details">
+            <div>
+              <dt>01 · Problem</dt>
+              <dd>Hospitality software needs intuitive interfaces backed by structured data. Integrating an AI chat capability also calls for a clear API boundary so different model providers and relevant knowledge sources can be used.</dd>
+            </div>
+            <div>
+              <dt>02 · Contribution</dt>
+              <dd>I worked on QualityFriend using Next.js and PostgreSQL, and on a TypeScript/Fastify chat API that integrates multiple LLM providers and MCP-based knowledge retrieval.</dd>
+            </div>
+            <div>
+              <dt>03 · Validation &amp; learning</dt>
+              <dd>The public chat API repository provides a technical reference for the provider integrations, API architecture and knowledge retrieval. It illustrates the distinction between an application-facing API and the external services it calls. No production performance or scale metrics are claimed.</dd>
+            </div>
+          </dl>
+          <div class="project-links case-links">
+            <a href="https://github.com/itsfahadmughal/qf_ai_chat_webapp_endpoints" target="_blank" rel="noopener noreferrer">Public chat API source ↗</a>
+          </div>
+        </article>
+        <article class="case-card reveal" id="case-vouchers" aria-labelledby="case-vouchers-title">
+          <div class="case-header">
+            <span class="case-label">Hotel Weihrerhof · Jul 2020–Feb 2024</span>
+            <h3 id="case-vouchers-title">Hotel vouchers — a dedicated web experience</h3>
+            <div class="tags"><span>Next.js</span><span>React</span><span>Hospitality software</span></div>
+          </div>
+          <dl class="case-details">
+            <div>
+              <dt>01 · Problem</dt>
+              <dd>Hotels need a dedicated way to present voucher-related services to guests and staff. A clear, maintainable web experience helps bring that function into the hotel's broader digital offering.</dd>
+            </div>
+            <div>
+              <dt>02 · Contribution</dt>
+              <dd>I contributed to a Next.js hotel voucher system during my full-time role at Hotel Weihrerhof, alongside other hospitality software projects.</dd>
+            </div>
+            <div>
+              <dt>03 · Scope &amp; learning</dt>
+              <dd>The project gave me further experience applying Next.js to a real hospitality use case. The emphasis was a dedicated web experience within a wider suite of hotel software. Employer-owned implementation details remain private.</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+      <p class="case-disclosure reveal">These summaries describe my contributions to existing commercial products, not sole authorship or measured performance outcomes. QualityFriend and the hotel voucher system are projects under the same Hotel Weihrerhof role. <a href="#projects">Explore separate portfolio demonstrations below.</a></p>
+    </section>
+
     <section id="projects" class="section">
       <div class="section-heading reveal">
-        <span class="kicker">03 · Selected work</span>
+        <span class="kicker">04 · Selected work</span>
         <h2>Commercial projects &amp; independent demos.</h2>
         <p class="section-note">Commercial contributions are listed separately from public portfolio projects. Employer source code remains private.</p>
       </div>
@@ -240,8 +346,9 @@
               <span>Docker</span>
             </div>
             <div class="project-links">
-              <a href="https://app.supplycanvas.com" target="_blank" rel="noopener noreferrer">Product ↗</a>
-              <a href="https://supplycanvas.com" target="_blank" rel="noopener noreferrer">Company ↗</a>
+              <a href="#case-supplycanvas">Read technical case study</a>
+              <a href="https://supplycanvas.com" target="_blank" rel="noopener noreferrer">Public product website ↗</a>
+              <a href="https://app.supplycanvas.com" target="_blank" rel="noopener noreferrer">Application (sign-in required) ↗</a>
             </div>
           </div>
         </article>
@@ -279,6 +386,7 @@
             </div>
 
             <div class="project-links">
+              <a href="#case-stav">Read technical case study</a>
               <a href="https://stav-dresden.de/en" target="_blank" rel="noopener noreferrer">
                 Visit website ↗
               </a>
@@ -298,6 +406,7 @@
               <span>Next.js</span><span>Fastify</span><span>PostgreSQL</span><span>LLM integration</span><span>MCP</span>
             </div>
             <div class="project-links">
+              <a href="#case-qualityfriend">Read technical case study</a>
               <a href="https://github.com/itsfahadmughal/qf_ai_chat_webapp_endpoints" target="_blank" rel="noopener noreferrer">Source code ↗</a>
             </div>
           </div>
@@ -323,6 +432,9 @@
               <span>PHP</span>
               <span>MySQL</span>
               <span>REST APIs</span>
+            </div>
+            <div class="project-links">
+              <a href="#case-vouchers">Read hotel voucher case study</a>
             </div>
           </div>
         </article>
@@ -584,7 +696,7 @@
 
     <section id="skills" class="section">
       <div class="section-heading reveal">
-        <span class="kicker">04 · Capabilities</span>
+        <span class="kicker">05 · Capabilities</span>
         <h2>A focused frontend profile, supported by full-stack depth.</h2>
       </div>
 
@@ -619,7 +731,7 @@
 
     <section class="section education">
       <div class="section-heading reveal">
-        <span class="kicker">05 · Education</span>
+        <span class="kicker">06 · Education</span>
         <h2>Continuous technical development.</h2>
       </div>
       <div class="education-grid reveal">
@@ -642,7 +754,7 @@
     </section>
 
     <section id="contact" class="section contact reveal">
-      <span class="kicker">06 · Contact</span>
+      <span class="kicker">07 · Contact</span>
       <h2>Let’s build a product people enjoy using.</h2>
       <p>I am seeking full-time frontend and full-stack opportunities in Germany and am open to relocation.</p>
       <div class="hero-actions">
@@ -662,6 +774,7 @@
     <p>© <span id="year"></span> Muhammad Fahad Manzoor</p>
   </footer>
 
+  <noscript><style>.reveal { opacity: 1; transform: none; } @media (max-width: 900px) { .site-header { position: static; height: auto; flex-wrap: wrap; padding: 14px; } .nav { display: flex; position: static; width: 100%; } .menu-toggle { display: none; } }</style></noscript>
   <script src="script.js"></script>
 </body>
 

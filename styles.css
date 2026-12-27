@@ -186,3 +186,48 @@ footer { width: min(calc(100% - 40px),var(--max)); margin: 0 auto; border-top: 1
 .demo-heading { margin-top: 55px; }
 .demo-heading + .section-note { margin: 0 0 24px; }
 .project-links { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+
+/* Commercial case studies share the portfolio's card design and responsive grid. */
+#case-studies, .case-card[id] { scroll-margin-top: 110px; }
+.case-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.case-card {
+  display: flex; flex-direction: column; min-width: 0;
+  border: 1px solid var(--line); border-radius: 22px;
+  background: linear-gradient(135deg,rgba(124,140,255,.09),rgba(83,223,189,.035));
+  padding: clamp(22px, 3vw, 36px);
+}
+.case-header { border-bottom: 1px solid var(--line); padding-bottom: 24px; }
+.case-label {
+  display: block; color: var(--accent-2); font-weight: 700;
+  letter-spacing: .04em; font-size: 12px; margin-bottom: 14px;
+}
+.case-header h3 { font-size: clamp(23px, 2.4vw, 32px); }
+.case-details { display: grid; gap: 22px; margin: 24px 0 0; }
+.case-details dt { color: var(--text); font-weight: 700; margin-bottom: 7px; }
+.case-details dd { color: var(--muted); margin: 0; }
+.case-links { padding-top: 22px; margin-top: auto; }
+.case-links a, .case-disclosure a { text-decoration: underline; text-underline-offset: .2em; }
+.case-disclosure { color: var(--muted); font-size: 14px; max-width: 800px; margin-top: 24px; }
+.case-disclosure a { color: var(--text); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 4px; }
+
+@media (max-width: 900px) {
+  .case-grid { grid-template-columns: 1fr; }
+  /* Extra navigation link needs the accessible collapse earlier on tablets. */
+  .menu-toggle { display: block; }
+  .nav {
+    display: none; position: absolute; left: 0; right: 0; top: 72px; padding: 18px;
+    border: 1px solid var(--line); border-radius: 16px; background: #0d1220;
+    flex-direction: column; align-items: stretch;
+  }
+  .nav.open { display: flex; }
+  .nav a { padding: 8px; }
+}
+
+main section[id] { scroll-margin-top: 110px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .project-card, .project-image img, .button { transition: none; }
+  .cursor-glow { display: none; }
+}
